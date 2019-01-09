@@ -59,10 +59,32 @@ high   | 70 ~ 100
 ### 1) 변화량
 affection : 5 ~ 15의 랜덤 값 증가
 
-## 1\. TOUCH
+## 3\. CURE
 ### 1) 변화량
-affection : 5 ~ 15의 랜덤 값 증가
+health : 5 ~ 15의 랜덤 값 증가
 
-## 1\. TOUCH
+## 4\. CLEAN
 ### 1) 변화량
-affection : 5 ~ 15의 랜덤 값 증가
+hygiene : 5 ~ 15의 랜덤 값 증가
+
+## 5\. EAT
+### 1) 변화량
+satiety : 5 ~ 15의 랜덤 값 증가
+
+- 안드로이드 개발자를 위해 값을 감소 하는 액션도 만들었습니다.
+
+## 5\. UNDO_TOUCH
+### 1) 변화량
+affection : 10 감소
+
+## 6\. UNDO_CURE
+### 1) 변화량
+health : 10 감소
+
+## 7\. UNDO_CLEAN
+### 1) 변화량
+hygiene : 10 감소
+
+## 8\. UNDO_EAT
+### 1) 변화량
+satiety : 10 감소
