@@ -1,4 +1,3 @@
-# 상태 (Condition)
 엄즈의 상태은 4가지가 있다.
 - 애정(affection)
 - 건강(health)
